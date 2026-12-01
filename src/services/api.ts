@@ -11,7 +11,7 @@ export interface VisitedEntry {
 }
 
 export interface Skill {
-  category: 'languages' | 'frontend' | 'backend' | 'mobile' | 'cloudDevOps' | 'monitoring';
+  category: 'languages' | 'frontend' | 'backend' | 'mobile' | 'cloudDevOps' | 'monitoring' | 'ai';
   icon: string;
   title: string;
   proficiency: string;

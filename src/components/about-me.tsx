@@ -44,8 +44,12 @@ export default function AboutMe() {
               <CardHeader>
                 <CardTitle>{t('about.intro.title')}</CardTitle>
               </CardHeader>
-              <CardContent className="text-[15px] leading-7">
-                <p>{t('about.intro.message')}</p>
+              <CardContent className="space-y-3 text-[15px] leading-7">
+                {t('about.intro.message')
+                  .split('\n')
+                  .map((paragraph) => (
+                    <p key={paragraph}>{paragraph}</p>
+                  ))}
               </CardContent>
             </Card>
           </motion.div>
