@@ -40,7 +40,7 @@ export default function AboutMe() {
             transition={{ delay: 0.1, duration: 0.6 }}
             viewport={{ once: true }}
           >
-            <Card className="h-full">
+            <Card className="h-full justify-center">
               <CardHeader>
                 <CardTitle>{t('about.intro.title')}</CardTitle>
               </CardHeader>

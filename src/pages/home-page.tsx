@@ -42,15 +42,10 @@ const HomePage: React.FC = () => {
         <main className="relative min-h-screen text-foreground">
           <Header darkMode={darkMode} onChange={toggleDarkMode} />
           <Hero />
-          <Separator />
           <AboutMe />
-          <Separator />
           <Skills />
-          <Separator />
           <Experience />
-          <Separator />
           <Projects />
-          <Separator />
           <WorldMap />
           <Separator />
           <Footer />
