@@ -23,7 +23,7 @@ export default function AboutMe() {
               <CardContent className="flex h-full flex-col p-0">
                 <img
                   className="min-h-[220px] w-full flex-1 rounded-t-lg object-cover"
-                  src={new URL('../assets/profile.jpg', import.meta.url).href}
+                  src={new URL('../assets/profile.webp', import.meta.url).href}
                   alt={t('about.name')}
                 />
                 <div className="p-4">
