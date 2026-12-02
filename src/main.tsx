@@ -1,5 +1,6 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
+import { MotionConfig } from 'motion/react';
 import reportWebVitals from './report-web-vitals';
 import AppRoot from './app-root';
 import './index.css';
@@ -8,7 +9,9 @@ import { I18nProvider } from './locale';
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
     <I18nProvider>
-      <AppRoot />
+      <MotionConfig reducedMotion="user">
+        <AppRoot />
+      </MotionConfig>
     </I18nProvider>
   </React.StrictMode>,
 );

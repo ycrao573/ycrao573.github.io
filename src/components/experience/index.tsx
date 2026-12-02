@@ -31,8 +31,7 @@ export default function Experience() {
             initial={{ opacity: 0, x: index % 2 === 0 ? 28 : -28 }}
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ delay: index * 0.08, duration: 0.55 }}
-            viewport={{ amount: 0.25, once: false }}
-            whileHover={{ y: -6 }}
+            viewport={{ amount: 0.25, once: true }}
           >
             <span className="absolute top-6 left-4 h-full w-px bg-border" />
             <img

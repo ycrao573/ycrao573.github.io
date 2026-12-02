@@ -23,7 +23,7 @@ export default function AboutMe() {
               <CardContent className="flex h-full flex-col p-0">
                 <img
                   className="min-h-[220px] w-full flex-1 rounded-t-lg object-cover"
-                  src={new URL('../assets/profile.jpg', import.meta.url).href}
+                  src={new URL('../assets/profile.webp', import.meta.url).href}
                   alt={t('about.name')}
                 />
                 <div className="p-4">
@@ -40,12 +40,16 @@ export default function AboutMe() {
             transition={{ delay: 0.1, duration: 0.6 }}
             viewport={{ once: true }}
           >
-            <Card className="h-full">
+            <Card className="h-full justify-center">
               <CardHeader>
                 <CardTitle>{t('about.intro.title')}</CardTitle>
               </CardHeader>
-              <CardContent className="text-[15px] leading-7">
-                <p>{t('about.intro.message')}</p>
+              <CardContent className="space-y-3 text-[15px] leading-7">
+                {t('about.intro.message')
+                  .split('\n')
+                  .map((paragraph) => (
+                    <p key={paragraph}>{paragraph}</p>
+                  ))}
               </CardContent>
             </Card>
           </motion.div>
