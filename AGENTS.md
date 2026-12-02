@@ -19,7 +19,7 @@ Docs are local at `node_modules/vite-plus/docs` or online at https://viteplus.de
 
 # Portfolio Project Guide
 
-Personal portfolio site for Rao Yuchen, deployed to GitHub Pages at https://ycrao573.github.io. Pushes to `master` trigger automatic deployment via GitHub Actions.
+Personal portfolio site for Rao Yuchen, deployed to GitHub Pages at https://yuchenrao.online. Pushes to `master` trigger automatic deployment via GitHub Actions.
 
 ## Tech Stack
 
