@@ -2,7 +2,7 @@
 
 Personal portfolio site built with React, TypeScript, Tailwind CSS, and shadcn/ui. Features an interactive 3D world map, bilingual support (EN/ZH), and dynamic content from a Cloudflare Workers API.
 
-**Live site:** https://ycrao573.github.io
+**Live site:** https://yuchenrao.online
 
 ## Prerequisites
 
